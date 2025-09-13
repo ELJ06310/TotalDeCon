@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>MegaPLUS+ - Totales</title>
+<style>
+    /* Estilos generales */
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        font-weight: bold; /* Texto en negrita */
+        background-color: #000; /* Fondo negro */
+        color: #fff; /* Texto blanco */
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+    }
+
+    /* Contenedor principal */
+    .container {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    /* Encabezado */
+    .header {
+        font-size: 1.3rem;
+        margin-bottom: 20px;
+        text-align: center;
+        color: #fff; /* Blanco */
+    }
+
+    /* Cada sección de contenido */
+    .item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 20px;
+        margin-bottom: 10px;
+        background-color: #1c1c1c; /* Fondo gris oscuro para resaltar */
+        border-radius: 10px;
+        font-size: 1.2rem;
+    }
+
+    /* Iconos de categoría */
+    .icon {
+        width: 30px;
+        height: 30px;
+        margin-right: 10px;
+    }
+
+    /* Pie de página con iconos */
+    .footer {
+        display: flex;
+        justify-content: space-around;
+        padding: 15px 0;
+        background-color: #111;
+        border-top: 1px solid #222;
+    }
+
+    .footer img {
+        width: 30px;
+        height: 30px;
+        cursor: pointer;
+        filter: invert(1); /* Iconos blancos */
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">Total de contenido disponible:</div>
+
+    <div class="item">
+        <div style="display:flex; align-items:center;">
+            <img src="https://img.icons8.com/fluency-systems-regular/48/ff00ff/movie.png" alt="Películas" class="icon">
+            PELÍCULAS:
+        </div>
+        <div>516</div>
+    </div>
+
+    <div class="item">
+        <div style="display:flex; align-items:center;">
+            <img src="https://img.icons8.com/fluency-systems-regular/48/ff0000/playlist.png" alt="Sagas" class="icon">
+            SAGAS:
+        </div>
+        <div>103</div>
+    </div>
+
+    <div class="item">
+        <div style="display:flex; align-items:center;">
+            <img src="https://img.icons8.com/fluency-systems-regular/48/ff00ff/tv-show.png" alt="Series" class="icon">
+            SERIES:
+        </div>
+        <div>195</div>
+    </div>
+</div>
+
+</body>
+</html>
